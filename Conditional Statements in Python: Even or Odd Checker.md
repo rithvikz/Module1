@@ -22,6 +22,6 @@ else:
 
 ## Output
 
-
+<img width="717" height="72" alt="image" src="https://github.com/user-attachments/assets/db1d7a33-a947-408b-ac50-b19cb7779f07" />
 
 ## Result
