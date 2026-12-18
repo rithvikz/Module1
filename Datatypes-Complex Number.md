@@ -27,3 +27,4 @@ print(x.imag)
 <img width="426" height="157" alt="image" src="https://github.com/user-attachments/assets/79c03ad0-47af-4619-b7bd-d3aedd3bebc3" />
 
 ## Result
+The program was executed successfully and the output was verified
