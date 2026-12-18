@@ -16,7 +16,7 @@ print(men_stepped_on_the_moon)
 ```
 
 ## Output
-<img width="395" height="45" alt="image" src="https://github.com/user-attachments/assets/43240c86-1434-4dcd-87c5-0d2db315a49d" />
+<img width="317" height="68" alt="image" src="https://github.com/user-attachments/assets/2aff6d97-3f30-4362-9a39-188cb84d4b24" />
 
 ## Result
 The program was executed successfully and the output was verified
